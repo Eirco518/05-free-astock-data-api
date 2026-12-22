@@ -57,3 +57,7 @@
 - 本仓库是方案与能力地图文档，不含任何 API Key、不含缓存数据、不含个人配置。
 - 数据源均为免费公开接口，个人研究使用：节流、缓存、不高频轮询、不转售、不绕登录墙。北向日净流入官方已停披露，永不编造。
 - 非投资建议 / Not investment advice.
+
+---
+
+作者 / Author: [Eirco518](https://github.com/Eirco518) · X: [@EircosaiboAI](https://x.com/EircosaiboAI)
