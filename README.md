@@ -1,4 +1,20 @@
-# 全免费自建A股数据 API 方案
+<div align="center">
+
+# 全免费自建 A股数据 API
+
+**零费用 · 不用买数据 · 口径自控**
+
+免费源 + 自算情绪/连板梯队 · SQLite 沉淀 · FastAPI 家用服务器
+
+![05号项目 · 方案与能力地图](https://img.shields.io/badge/05%E5%8F%B7%E9%A1%B9%E7%9B%AE%20%C2%B7%20%E6%96%B9%E6%A1%88%E4%B8%8E%E8%83%BD%E5%8A%9B%E5%9C%B0%E5%9B%BE-orange?style=for-the-badge)
+
+![License](https://img.shields.io/badge/License-MIT-green) ![Python](https://img.shields.io/badge/Python-FastAPI-blue) ![Markets](https://img.shields.io/badge/Markets-A%E8%82%A1-red) ![Data](https://img.shields.io/badge/Data-%E5%85%8D%E8%B4%B9%E6%BA%90-brightgreen)
+
+[数据源](#2-数据源全部免费复用现有栈) · [架构](#3-架构家用服务器串行限额网关稳定优先) · [分期](#4-分期) · [第三方实测](docs/KPL-API.md)
+
+作者 / Author: Eirco518 · X: @EircosaiboAI
+
+</div>
 
 > 2026-12-17 方案稿。目标：零新增费用，数据口径自控，服务自己的量化简报/虚拟盘。
 >
